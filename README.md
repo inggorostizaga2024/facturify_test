@@ -100,7 +100,7 @@ ya está configurado para localhost:5173.
 # Backend
 cd backend && php artisan test
 
-# Frontend (si tienes tiempo)
+# Frontend
 cd frontend && npm test
 ```
 
@@ -112,41 +112,28 @@ La hice tipo terminal como se muestra en el ejemplo. Los estados de loading/erro
 
 ## Cómo trabajé
 
-Commits chicos por feature:
-1. Setup Laravel + Sanctum
-2. Auth endpoints
-3. Inbox endpoints + policies
-4. UI terminal en React
-5. Conectar frontend con backend
-6. Tests y documentación
+1. Setup Laravel + Sanctum, Auth endpoints, Inbox endpoints + policies. UI terminal en React, Conectar frontend con backend, Tests y documentación
 
-## Uso de IA (siendo honesto)
-
-Sí usé ChatGPT/Copilot para acelerar el boilerplate y revisar casos edge. Pero la arquitectura, integración y corrección de bugs reales fue mío.
+## Uso de IA 
+Sí usé ChatGPT/Copilot para acelerar el desarrollo. Pero la arquitectura, integración y corrección de bugs reales fue mío.
 
 **Lo que hice yo:**
-- Definir la estructura de APIs y base de datos
+- Definir la estructura de APIs y base de datos, controllers/requests
 - Integrar React con estados reales (loading, errores, etc)
 - Arreglar problemas de CORS, imports, policies
 - Adaptar snippets a los requerimientos
 
 **Lo que me ayudó la IA:**
-- Boilerplate inicial de controllers/requests
 - Ideas para la UI terminal
-- Snippets de Laravel que después ajusté
+- Snippets de Laravel que después ajusté (Autocompletado de sintaxis de laravel)
 
 Prompts que usé:
 - "UI tipo terminal para chat en React"
 - "Endpoints REST para inbox con Sanctum"
-- "Policies para conversaciones en Laravel"
 - "Resolver CORS con Sanctum token mode"
 
 Todo lo generado lo revisé, entendí y adapté para que funcione.
 
-## Cosas que faltan (si tuviera más tiempo)
+## Cosas que faltan 
 
-- Contador de mensajes no leídos
-- Crear conversaciones nuevas desde la UI
-- Búsqueda de conversaciones
-- Más tests en el frontend
 - Notificaciones en tiempo real (websockets)
